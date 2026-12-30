@@ -27,7 +27,7 @@
     "@aws-sdk/protocol-http": "^3.374.0",
     "@aws-sdk/signature-v4": "^3.374.0",
     "@popperjs/core": "^2.11.8",
-    "aws-amplify": "^6.20.0",
+    "aws-amplify": "^6.22.3",
     "bootstrap": "^5.3.3",
     "bootstrap-icons": "^1.11.3",
     "crypto-js": "^4.2.0",
