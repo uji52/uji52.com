@@ -6,6 +6,7 @@ on:
     types: [closed]
 jobs:
   Deploy:
+    if: github.event.pull_request.merged == true
     runs-on: ubuntu-24.04
     env:
       AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
