@@ -1,7 +1,8 @@
 version: 2
+# リポジトリの Default branch を develop に設定し、
+# version updates / security updates の両方を develop 向けにする
 updates:
   - package-ecosystem: "npm"
     directory: "/"
     schedule:
       interval: "weekly"
-    target-branch: "develop"
